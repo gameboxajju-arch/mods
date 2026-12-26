@@ -49,6 +49,16 @@
     "tag": "autologin/v1.2.2",
     "version": "1.2.2"
   },
+  "lively-hands": {
+    "asset": "lively_hands-0.7.0_1.smod",
+    "download_url": "https://github.com/IsoFlare/LIVELY-HANDS-MOD/releases/download/V0.7.0/lively_hands-0.7.0_1.smod",
+    "name": "Lively Hands",
+    "published_at": "2026-12-26T17:09:07Z",
+    "sha256": "e414279f4892af2176db57849a88e3a5c00c002a125e668021d493358cbaba87",
+    "size": 207928,
+    "tag": "V0.7.0",
+    "version": "0.7.0"
+  },
   "locator-heads": {
     "asset": "locator_heads-1.1.2.smod",
     "download_url": "https://github.com/SkyeSlav/locator-heads/releases/download/locator_heads/v1.1.2/locator_heads-1.1.2.smod",
