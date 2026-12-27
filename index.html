@@ -47,12 +47,15 @@ layout: default
     const url = new URL(window.location.href);
     searchInput.value = url.searchParams.get("q") ?? "";
 
+    const normalizeSearch = (text) =>
+      text.toLowerCase().replace(/[\-‐‑‒–—]/g, "").trim();
+
     searchInput.addEventListener("input", () => {
       const value = searchInput.value.trim();
-      const query = value.toLowerCase();
+      const query = normalizeSearch(value);
 
       modCards.forEach((card) => {
-        card.hidden = !card.dataset.search.toLowerCase().includes(query);
+        card.hidden = !normalizeSearch(card.dataset.search).includes(query);
       });
 
       if (value) {
