@@ -8,16 +8,28 @@ layout: default
     <p>Community-built additions for Starling, collected in one place.</p>
   </header>
 
-  <div class="mod-search">
-    <label for="mod-search">Search mods</label>
-    <input id="mod-search" type="search" placeholder="Search by name or description" autocomplete="off">
+  <div class="mod-controls">
+    <div class="mod-search">
+      <label for="mod-search">Search mods</label>
+      <input id="mod-search" type="search" placeholder="Search by name or description" autocomplete="off">
+    </div>
+    <div class="mod-filter">
+      <label for="author-filter">Filter by author</label>
+      <select id="author-filter">
+        <option value="">All authors</option>
+        {% assign authors = site.mods | map: "author" | uniq | sort %}
+        {% for author in authors %}
+          <option value="{{ author | escape }}">{{ author | escape }}</option>
+        {% endfor %}
+      </select>
+    </div>
   </div>
 
   <section class="mod-grid" aria-label="Available mods">
     {% assign mods = site.mods | sort: "name" %}
 
     {% for mod in mods %}
-      <article class="mod-card" data-search="{{ mod.name }} {{ mod.summary | strip | escape }}">
+      <article class="mod-card" data-search="{{ mod.name }} {{ mod.summary | strip | escape }}" data-author="{{ mod.author | escape }}">
         <a class="card-title" href="{{ mod.url | relative_url }}">
           {% if mod.icon %}
             <img
@@ -43,19 +55,24 @@ layout: default
 
   <script>
     const searchInput = document.querySelector("#mod-search");
+    const authorFilter = document.querySelector("#author-filter");
     const modCards = document.querySelectorAll(".mod-card");
     const url = new URL(window.location.href);
     searchInput.value = url.searchParams.get("q") ?? "";
+    authorFilter.value = url.searchParams.get("author") ?? "";
 
     const normalizeSearch = (text) =>
       text.toLowerCase().replace(/[\-‐‑‒–—]/g, "").trim();
 
-    searchInput.addEventListener("input", () => {
+    const updateCards = () => {
       const value = searchInput.value.trim();
       const query = normalizeSearch(value);
+      const author = authorFilter.value;
 
       modCards.forEach((card) => {
-        card.hidden = !normalizeSearch(card.dataset.search).includes(query);
+        const matchesSearch = normalizeSearch(card.dataset.search).includes(query);
+        const matchesAuthor = !author || card.dataset.author === author;
+        card.hidden = !(matchesSearch && matchesAuthor);
       });
 
       if (value) {
@@ -63,9 +80,19 @@ layout: default
       } else {
         url.searchParams.delete("q");
       }
+      if (author) {
+        url.searchParams.set("author", author);
+      } else {
+        url.searchParams.delete("author");
+      }
       window.history.replaceState({}, "", url);
-    });
+    };
 
-    searchInput.dispatchEvent(new Event("input"));
+    searchInput.addEventListener("input", updateCards);
+    authorFilter.addEventListener("change", updateCards);
+    if (!Array.from(authorFilter.options).some((option) => option.value === authorFilter.value)) {
+      authorFilter.value = "";
+    }
+    updateCards();
   </script>
 </main>
