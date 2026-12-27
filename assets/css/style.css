@@ -25,6 +25,8 @@ h1{font-size:clamp(64px,11vw,132px);line-height:.92;letter-spacing:-.075em;font-
 .mod-search input::placeholder{color:var(--dim)}
 .mod-search input:focus,.mod-filter select:focus{border-color:var(--vio);background:#17151e}
 .mod-filter{width:min(100%,220px)}
+.mod-results{min-height:1.5em;margin:8px 0 0;color:var(--dim);font:12.5px 'Public Sans',sans-serif;letter-spacing:normal}
+.mod-empty{grid-column:1/-1;margin:22px 0;color:var(--mut);font-size:14px;line-height:1.6}
 .mod-card[hidden]{display:none}
 .mod-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 42px;padding-top:14px}
 .mod-card{min-width:0;padding:28px 8px 30px 0;border-bottom:1px solid var(--line);transition:background .2s,padding .25s}

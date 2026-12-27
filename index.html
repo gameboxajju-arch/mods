@@ -25,6 +25,8 @@ layout: default
     </div>
   </div>
 
+  <p class="mod-results" id="mod-results" aria-live="polite"></p>
+
   <section class="mod-grid" aria-label="Available mods">
     {% assign mods = site.mods | sort: "name" %}
 
@@ -51,12 +53,15 @@ layout: default
     {% else %}
       <p>No mods available yet.</p>
     {% endfor %}
+    <p class="mod-empty" id="mod-empty" hidden>No mods match your search. Try a different name or author.</p>
   </section>
 
   <script>
     const searchInput = document.querySelector("#mod-search");
     const authorFilter = document.querySelector("#author-filter");
     const modCards = document.querySelectorAll(".mod-card");
+    const resultsStatus = document.querySelector("#mod-results");
+    const emptyMessage = document.querySelector("#mod-empty");
     const url = new URL(window.location.href);
     searchInput.value = url.searchParams.get("q") ?? "";
     authorFilter.value = url.searchParams.get("author") ?? "";
@@ -69,11 +74,16 @@ layout: default
       const query = normalizeSearch(value);
       const author = authorFilter.value;
 
+      let visibleCount = 0;
       modCards.forEach((card) => {
         const matchesSearch = normalizeSearch(card.dataset.search).includes(query);
         const matchesAuthor = !author || card.dataset.author === author;
         card.hidden = !(matchesSearch && matchesAuthor);
+        if (!card.hidden) visibleCount += 1;
       });
+
+      resultsStatus.textContent = `${visibleCount} ${visibleCount === 1 ? "mod" : "mods"} found`;
+      emptyMessage.hidden = visibleCount !== 0;
 
       if (value) {
         url.searchParams.set("q", value);
