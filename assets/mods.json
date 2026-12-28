@@ -1,0 +1,65 @@
+[
+  {
+    "id": "auto-lunge",
+    "name": "Auto Lunge",
+    "summary": "Lunge with your spear more often using same-tick attribute swapping.",
+    "author": "Christianzz4603",
+    "icon": "https://raw.githubusercontent.com/Christianzz4603/Auto-Lunge-/refs/heads/main/icon.png",
+    "url": "/mods/auto-lunge/",
+    "version": "0.1.0"
+  },
+  {
+    "id": "durability-ping",
+    "name": "Durability Ping",
+    "summary": "Durability warnings for Sunrise and Starling: a red action-bar notice and a double ping before your gear breaks.",
+    "author": "SkyeSlav",
+    "icon": "https://raw.githubusercontent.com/SkyeSlav/durability-ping/refs/heads/main/icon.png",
+    "url": "/mods/durability-ping/",
+    "version": "1.0.0"
+  },
+  {
+    "id": "letmeafk",
+    "name": "LetMeAFK",
+    "summary": "Keeps you from going AFK on Starling, with timed actions and auto-logout.",
+    "author": "SkyeSlav",
+    "icon": "https://raw.githubusercontent.com/SkyeSlav/letmeafk/refs/heads/main/smod/icon.png",
+    "url": "/mods/letmeafk/",
+    "version": "1.1.2"
+  },
+  {
+    "id": "letmefish",
+    "name": "LetMeFish",
+    "summary": "Auto fishing for Starling: reels in on the bite and casts again.",
+    "author": "SkyeSlav",
+    "icon": "https://raw.githubusercontent.com/SkyeSlav/letmefish/refs/heads/main/smod/icon.png",
+    "url": "/mods/letmefish/",
+    "version": "1.1.2"
+  },
+  {
+    "id": "letmein",
+    "name": "LetMeIn",
+    "summary": "Auto Login and Auto Register for Starling: logs you in on join and registers you when no password is saved.",
+    "author": "SkyeSlav",
+    "icon": "https://raw.githubusercontent.com/SkyeSlav/letmein/refs/heads/main/smod/icon.png",
+    "url": "/mods/letmein/",
+    "version": "1.2.2"
+  },
+  {
+    "id": "lively-hands",
+    "name": "Lively Hands",
+    "summary": "Visible, animated first-person hands. An original mod, not a port.",
+    "author": "IsoFlare",
+    "icon": "https://raw.githubusercontent.com/IsoFlare/LIVELY-HANDS-MOD/refs/heads/main/docs/logo.png",
+    "url": "/mods/lively-hands/",
+    "version": "0.8.0"
+  },
+  {
+    "id": "locator-heads",
+    "name": "Locator Heads",
+    "summary": "Player heads on the locator bar for Starling.",
+    "author": "SkyeSlav",
+    "icon": "https://raw.githubusercontent.com/SkyeSlav/locator-heads/refs/heads/main/smod/icon.png",
+    "url": "/mods/locator-heads/",
+    "version": "1.1.2"
+  }
+]
