@@ -61,5 +61,14 @@
     "icon": "https://raw.githubusercontent.com/SkyeSlav/locator-heads/refs/heads/main/smod/icon.png",
     "url": "/mods/locator-heads/",
     "version": "1.1.2"
+  },
+  {
+    "id": "odin_port",
+    "name": "Odin Port",
+    "summary": "Client-side Hypixel SkyBlock HUD, ported from Odin.",
+    "author": "notKRISHNA007",
+    "icon": "https://raw.githubusercontent.com/notKRISHNA007/Odin-starling/refs/heads/main/icon.png",
+    "url": "/mods/odin_port/",
+    "version": "0.9.7"
   }
 ]
