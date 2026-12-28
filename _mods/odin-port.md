@@ -1,5 +1,5 @@
 ---
-id: odin_port
+id: odin-port
 name: "Odin Port"
 type: smod
 summary: "Client-side Hypixel SkyBlock HUD, ported from Odin."
