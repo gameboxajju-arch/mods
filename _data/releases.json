@@ -69,7 +69,7 @@
     "tag": "locator_heads/v1.1.2",
     "version": "1.1.2"
   },
-  "odin_port": {
+  "odin-port": {
     "asset": "odin_port-0.9.7.smod",
     "download_url": "https://github.com/notKRISHNA007/Odin-starling/releases/download/v0.9.7/odin_port-0.9.7.smod",
     "name": "Odin Port",
