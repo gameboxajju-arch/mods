@@ -56,10 +56,26 @@ layout: default
     <p class="mod-empty" id="mod-empty" hidden>No mods match your search. Try a different name or author.</p>
   </section>
 
+  {% assign wip_mods = site.wip | sort: "name" %}
+  {% if wip_mods.size > 0 %}
+    <h2 class="wip-heading">In development</h2>
+    <section class="mod-grid" aria-label="Mods in development">
+      {% for mod in wip_mods %}
+        {% assign file_id = mod.path | split: "/" | last | remove: ".md" %}
+        {% assign progress = site.data.wip[file_id] %}
+        <article class="mod-card">
+          <a class="card-title" href="{{ mod.modrinth }}"><h3>{{ mod.name }}</h3></a>
+          <p class="card-description">{{ mod.summary | strip }}</p>
+          <span class="card-author">by {{ mod.author }}{% if progress.parts_total %}, {{ progress.parts_done }} of {{ progress.parts_total }} parts done{% endif %}</span>
+        </article>
+      {% endfor %}
+    </section>
+  {% endif %}
+
   <script>
     const searchInput = document.querySelector("#mod-search");
     const authorFilter = document.querySelector("#author-filter");
-    const modCards = document.querySelectorAll(".mod-card");
+    const modCards = document.querySelectorAll(".mod-card[data-search]");
     const resultsStatus = document.querySelector("#mod-results");
     const emptyMessage = document.querySelector("#mod-empty");
     const url = new URL(window.location.href);
