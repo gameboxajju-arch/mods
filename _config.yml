@@ -27,6 +27,8 @@ collections:
   mods:
     output: true
     permalink: /:name/
+  wip:
+    output: false
 
 defaults:
   - scope:
