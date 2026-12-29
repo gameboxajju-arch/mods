@@ -1,0 +1,17 @@
+name: Mod request
+description: Ask for a mod to be made for Starling
+title: "[Mod request] "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Mod link
+      description: The mod's page, for example on Modrinth
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why do people want it?
+    validations:
+      required: true
