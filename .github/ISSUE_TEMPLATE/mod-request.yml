@@ -2,6 +2,17 @@ name: Mod request
 description: Ask for a mod to be made for Starling
 title: "[Mod request] "
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Before creating a request, search the [Sunrise Registry](https://playsunrise.net/mods) to see whether this mod is already listed. If it is, please don't create a request for it here. If you can't find it, continue with this form.
+  - type: checkboxes
+    id: registry-check
+    attributes:
+      label: Registry check
+      options:
+        - label: I checked the Sunrise Registry and couldn't find this mod.
+          required: true
   - type: input
     id: link
     attributes:
