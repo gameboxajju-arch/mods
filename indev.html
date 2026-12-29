@@ -1,0 +1,26 @@
+---
+layout: default
+permalink: /indev/
+---
+
+<main class="wrap">
+  <header class="page-heading">
+    <h1>Indev</h1>
+    <p>Mods currently being worked on.</p>
+  </header>
+
+  {% assign wip_mods = site.wip | sort: "name" %}
+  {% if wip_mods.size > 0 %}
+    <section class="mod-grid" aria-label="Mods in development">
+      {% for mod in wip_mods %}
+        {% assign file_id = mod.path | split: "/" | last | remove: ".md" %}
+        {% assign progress = site.data.wip[file_id] %}
+        <article class="mod-card">
+          <a class="card-title" href="{{ mod.modrinth }}"><h2>{{ mod.name }}</h2></a>
+          <p class="card-description">{{ mod.summary | strip }}</p>
+          <span class="card-author">by {{ mod.author }}{% if progress.parts_total %}, {{ progress.parts_done }} of {{ progress.parts_total }} parts done{% endif %}</span>
+        </article>
+      {% endfor %}
+    </section>
+  {% endif %}
+</main>
