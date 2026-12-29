@@ -70,13 +70,13 @@
     "version": "1.1.2"
   },
   "odin-port": {
-    "asset": "odin_port-0.9.7.smod",
-    "download_url": "https://github.com/notKRISHNA007/Odin-starling/releases/download/v0.9.7/odin_port-0.9.7.smod",
+    "asset": "odin_port-0.9.9.smod",
+    "download_url": "https://github.com/notKRISHNA007/Odin-starling/releases/download/v0.9.9/odin_port-0.9.9.smod",
     "name": "Odin Port",
-    "published_at": "2026-12-28T12:02:41Z",
-    "sha256": "a4274f8078b0260d5ea3452e97b311e22506147f7ae9ad7ca1deb5dea10ae7c7",
-    "size": 361471,
-    "tag": "v0.9.7",
-    "version": "0.9.7"
+    "published_at": "2026-12-29T05:35:35Z",
+    "sha256": "2ea9018827876dd2e7217cc0182e0cb078544a9c5dafa6ed04e12bc664ccd062",
+    "size": 414553,
+    "tag": "v0.9.9",
+    "version": "0.9.9"
   }
 }
