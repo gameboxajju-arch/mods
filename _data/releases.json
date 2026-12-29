@@ -78,5 +78,15 @@
     "size": 414553,
     "tag": "v0.9.9",
     "version": "0.9.9"
+  },
+  "simple-voice-port": {
+    "asset": "voicechat_client.smod",
+    "download_url": "https://github.com/v1nx0/starling-simple-voice-port/releases/download/v0.4.3/voicechat_client.smod",
+    "name": "Simple Voice Port",
+    "published_at": "2026-12-28T23:31:22Z",
+    "sha256": "6f8b6ad38c49807671ad600196fd611bda71533a4fee48590ce447b1ec93c00f",
+    "size": 1430237,
+    "tag": "v0.4.3",
+    "version": "0.4.3"
   }
 }

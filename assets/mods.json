@@ -70,5 +70,14 @@
     "icon": "https://raw.githubusercontent.com/notKRISHNA007/Odin-starling/refs/heads/main/icon.png",
     "url": "/mods/odin-port/",
     "version": "0.9.9"
+  },
+  {
+    "id": "simple-voice-port",
+    "name": "Simple Voice Port",
+    "summary": "Voice chat for Starling: talk to players near you on servers with Simple Voice Chat 2.4 to 2.7.",
+    "author": "v1nx0",
+    "icon": "https://raw.githubusercontent.com/v1nx0/starling-simple-voice-port/refs/heads/main/client/icon.png",
+    "url": "/mods/simple-voice-port/",
+    "version": "0.4.3"
   }
 ]
