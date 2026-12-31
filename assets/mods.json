@@ -18,6 +18,15 @@
     "version": "1.0.0"
   },
   {
+    "id": "e4mc-starling",
+    "name": "E4mc",
+    "summary": "Open a LAN world to the internet through an e4mc relay.",
+    "author": "notKRISHNA007",
+    "icon": "https://raw.githubusercontent.com/notKRISHNA007/e4mc-starling/refs/heads/main/icon.png",
+    "url": "/mods/e4mc-starling/",
+    "version": "0.1.0"
+  },
+  {
     "id": "letmeafk",
     "name": "LetMeAFK",
     "summary": "Keeps you from going AFK on Starling, with timed actions and auto-logout.",
@@ -61,6 +70,15 @@
     "icon": "https://raw.githubusercontent.com/SkyeSlav/locator-heads/refs/heads/main/smod/icon.png",
     "url": "/mods/locator-heads/",
     "version": "1.1.2"
+  },
+  {
+    "id": "marlowcrystal",
+    "name": "Marlow's Crystal Optimizer",
+    "summary": "",
+    "author": "notKRISHNA007",
+    "icon": "https://raw.githubusercontent.com/notKRISHNA007/Marlows-crystal-optimizer-starling/refs/heads/main/icon.png",
+    "url": "/mods/marlowcrystal/",
+    "version": "0.1.0"
   },
   {
     "id": "odin-port",

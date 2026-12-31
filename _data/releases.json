@@ -19,6 +19,16 @@
     "tag": "v1.0.0",
     "version": "1.0.0"
   },
+  "e4mc-starling": {
+    "asset": "E4mc-starling.smod",
+    "download_url": "https://github.com/notKRISHNA007/e4mc-starling/releases/download/0.1.0/E4mc-starling.smod",
+    "name": "E4mc",
+    "published_at": "2026-12-30T12:43:03Z",
+    "sha256": "f3de94b8972ab877021d8482d85ae85fa25401dc1bb7b2a9da5a2f597276e316",
+    "size": 1816568,
+    "tag": "0.1.0",
+    "version": "0.1.0"
+  },
   "letmeafk": {
     "asset": "letmeafk-1.1.2.smod",
     "download_url": "https://github.com/SkyeSlav/letmeafk/releases/download/letmeafk/v1.1.2/letmeafk-1.1.2.smod",
@@ -68,6 +78,16 @@
     "size": 39164,
     "tag": "locator_heads/v1.1.2",
     "version": "1.1.2"
+  },
+  "marlowcrystal": {
+    "asset": "marlowcrystal.smod",
+    "download_url": "https://github.com/notKRISHNA007/Marlows-crystal-optimizer-starling/releases/download/0.1.0/marlowcrystal.smod",
+    "name": "Marlow's Crystal Optimizer",
+    "published_at": "2026-12-30T05:42:10Z",
+    "sha256": "af4fb836ebef68cad8974558df9f397c915df01144c8bac82913e8ad0f49de7b",
+    "size": 118321,
+    "tag": "0.1.0",
+    "version": "0.1.0"
   },
   "odin-port": {
     "asset": "odin_port-0.9.9.smod",
