@@ -22,6 +22,7 @@ title: Starling Mods
 description: Community-developed mods made for Starling. Each one was reviewed before it was listed
 baseurl: "/mods" # the subpath of your site, e.g. /blog
 url: "https://starling.vasys.ru" # the base hostname & protocol for your site, e.g. http://example.com
+og_image: "https://starling.vasys.ru/assets/images/og.png"
 
 collections:
   mods:
